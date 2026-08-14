@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08051a">
+  <title>For Moly — A Little Galaxy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stars"></canvas>
+  <div class="nebula"></div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="moon-wrap" aria-hidden="true">
+        <div class="moon"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+      </div>
+
+      <p class="eyebrow">A tiny universe, made for one amazing person</p>
+      <h1>Happy Birthday,<br><span>Moly</span> ✨</h1>
+      <p class="subtitle">01 • 01 • 2006</p>
+      <p class="intro">Tonight, the stars have a little something to say.</p>
+
+      <button class="cosmic-btn" id="enterBtn">Enter the galaxy <span>↓</span></button>
+      <div class="scroll-hint">scroll to explore</div>
+    </section>
+
+    <section class="story reveal">
+      <div class="section-label">01 / THE NIGHT SKY</div>
+      <h2>Some people are<br><span>rare like stars.</span></h2>
+      <p>
+        Moly, this little corner of the universe is for you.
+        Not because the galaxy needed another star — but because
+        every great friendship deserves a place among them.
+      </p>
+      <div class="stats">
+        <div><strong>01.01.2006</strong><span>Your beginning</span></div>
+        <div><strong>∞</strong><span>Good memories ahead</span></div>
+        <div><strong>1</strong><span>Very special bestie</span></div>
+      </div>
+    </section>
+
+    <section class="gallery reveal">
+      <div class="section-label">02 / MEMORY ORBIT</div>
+      <h2>Moments worth<br><span>keeping forever.</span></h2>
+
+      <div class="photo-grid">
+        <figure class="photo-card large">
+          <img src="photos/photo1.svg" alt="Replace with a favorite photo">
+          <figcaption>Memory 01</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="photos/photo2.svg" alt="Replace with a favorite photo">
+          <figcaption>Memory 02</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="photos/photo3.svg" alt="Replace with a favorite photo">
+          <figcaption>Memory 03</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="photos/photo4.svg" alt="Replace with a favorite photo">
+          <figcaption>Memory 04</figcaption>
+        </figure>
+      </div>
+      <p class="hint">Replace the four files inside <code>photos/</code> with your own pictures.</p>
+    </section>
+
+    <section class="letter reveal">
+      <div class="section-label">03 / TRANSMISSION</div>
+      <div class="glass-letter">
+        <div class="stamp">✦ BEST FRIEND ✦</div>
+        <h2>Dear Moly,</h2>
+        <p>
+          Happy Birthday to one of the people who makes ordinary days
+          feel a little brighter. I hope this new chapter brings you
+          countless reasons to smile, exciting adventures, and memories
+          that become stories we laugh about years from now.
+        </p>
+        <p>
+          Keep being you. Keep dreaming big. And whenever life feels
+          enormous, remember that somewhere in this little galaxy,
+          there will always be a star with your name on it.
+        </p>
+        <p class="sign">— Your best friend 🌙</p>
+      </div>
+    </section>
+
+    <section class="surprise reveal" id="surprise">
+      <div class="planet" aria-hidden="true"></div>
+      <div class="section-label">04 / COSMIC SURPRISE</div>
+      <h2>One last thing...</h2>
+      <button class="gift-btn" id="giftBtn">Open the cosmic gift 🎁</button>
+      <div class="gift-message" id="giftMessage" aria-live="polite">
+        <span>🌙</span>
+        <h3>May your next orbit be incredible.</h3>
+        <p>Happy Birthday, Moly. Keep shining.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="mini-moon"></div>
+      <p>Made from a little stardust for <strong>Moly</strong> ✦</p>
+      <p class="date">01 / 01 / 2006</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
